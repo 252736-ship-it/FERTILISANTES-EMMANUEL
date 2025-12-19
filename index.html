@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agropecuaria Emmanuel | Líderes en el Campo</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Poppins', sans-serif; scroll-behavior: smooth; }
+        :root {
+            --agro-dark: #1a4731;
+            --agro-light: #2d8a5d;
+            --gold: #c5a059;
+        }
+        .text-agro-dark { color: var(--agro-dark); }
+        .bg-agro-dark { background-color: var(--agro-dark); }
+        .bg-gold { background-color: var(--gold); }
+        .text-gold { color: var(--gold); }
+        
+        .hero-section {
+            background: linear-gradient(rgba(26, 71, 49, 0.92), rgba(0, 0, 0, 0.75)), url('https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=1920&q=80');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+
+        .product-card {
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            animation: fadeIn 0.5s ease-out forwards;
+        }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .product-card:hover {
+            transform: translateY(-12px);
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.15);
+        }
+
+        .filter-btn {
+            transition: all 0.3s ease;
+        }
+        .filter-btn.active {
+            background-color: var(--agro-dark);
+            color: white;
+            transform: scale(1.05);
+            box-shadow: 0 10px 15px -3px rgba(26, 71, 49, 0.3);
+        }
+
+        .floating-whatsapp {
+            animation: pulse-whatsapp 2s infinite;
+        }
+        @keyframes pulse-whatsapp {
+            0% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7); }
+            70% { box-shadow: 0 0 0 15px rgba(37, 211, 102, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0); }
+        }
+
+        .floating-call {
+            animation: pulse-call 2s infinite;
+        }
+        @keyframes pulse-call {
+            0% { box-shadow: 0 0 0 0 rgba(255, 0, 0, 0.7); }
+            70% { box-shadow: 0 0 0 15px rgba(255, 0, 0, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(255, 0, 0, 0); }
+        }
+
+        .logo-frame {
+            position: relative;
+            display: inline-flex;
+            padding: 6px;
+            border-radius: 9999px;
+            border: 3px solid var(--gold);
+            background: #ffffff;
+            box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+            overflow: hidden;
+        }
+        .logo-frame.hero {
+            padding: 12px;
+            box-shadow: 0 10px 28px rgba(0, 0, 0, 0.18);
+        }
+        .logo-frame img {
+            position: relative;
+            z-index: 1;
+            border-radius: inherit;
+            background: transparent;
+        }
+    </style>
+</head>
+<body class="bg-slate-50">
+
+    <!-- Navbar -->
+    <nav class="bg-agro-dark shadow-lg sticky top-0 z-50 border-b-4 border-gold">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <div class="flex items-center gap-4">
+                <div class="logo-frame">
+                    <img src="logo.png" alt="Logo Agropecuaria Emmanuel" class="h-14 w-14 rounded-full shadow-lg">
+                </div>
+                <div>
+                    <span class="block text-white font-extrabold text-lg leading-none tracking-tight">AGROPECUARIA</span>
+                    <span class="block text-gold font-bold text-base tracking-[0.2em]">EMMANUEL</span>
+                </div>
+            </div>
+            <div class="hidden md:flex gap-6 font-bold text-white uppercase text-xs tracking-wider">
+                <a href="#inicio" class="hover:text-gold transition">Inicio</a>
+                <a href="#productos" class="hover:text-gold transition">Catálogo</a>
+                <a href="#marcas" class="hover:text-gold transition">Marcas</a>
+                <a href="#contacto" class="hover:text-gold transition">Ubicación</a>
+            </div>
+            <a href="https://wa.me/51986230453" class="bg-[#25D366] text-white px-5 py-2 rounded-xl font-bold flex items-center gap-2 hover:bg-green-600 transition shadow-sm text-sm">
+                <i class="fab fa-whatsapp"></i> PEDIDOS
+            </a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="hero-section min-h-[85vh] flex items-center justify-center text-center px-4">
+        <div class="max-w-4xl">
+            <div class="mb-8 relative inline-block">
+                <div class="absolute inset-0 bg-gold rounded-full blur-3xl opacity-30 animate-pulse"></div>
+                <div class="logo-frame hero relative w-44 h-44 md:w-60 md:h-60 shadow-2xl mx-auto">
+                    <img src="logo.png" alt="Logo Agropecuaria Emanuel" class="w-full h-full rounded-full">
+                </div>
+            </div>
+            <h1 class="text-5xl md:text-8xl font-black text-white mb-6 tracking-tighter uppercase">AGROPECUARIA <br><span class="text-gold italic">EMMANUEL</span></h1>
+            <p class="text-xl md:text-2xl text-gray-200 font-light mb-12 max-w-2xl mx-auto leading-relaxed">
+                Tu aliado confiable en el campo. Productos de calidad para agricultura y ganadería, con asesoría técnica profesional.
+            </p>
+            <div class="flex flex-wrap justify-center gap-6">
+                <a href="#productos" class="bg-gold text-white px-12 py-5 rounded-2xl font-black text-xl hover:scale-105 transition shadow-2xl uppercase tracking-wider">Ver Catálogo</a>
+                <a href="https://wa.me/51986230453" class="bg-white/10 backdrop-blur-md text-white border border-white/40 px-12 py-5 rounded-2xl font-black text-xl hover:bg-white/20 transition shadow-xl uppercase">Asesoría por WhatsApp</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Marcas -->
+    <section id="marcas" class="py-16 bg-white border-b border-gray-100 overflow-hidden">
+        <div class="container mx-auto px-4">
+            <h2 class="text-center text-4xl font-black text-agro-dark mb-4">Trabajamos con las Mejores Marcas</h2>
+            <p class="text-center text-gray-500 mb-12">Distribuidores autorizados de productos líderes en agricultura y ganadería</p>
+            <div class="flex flex-wrap justify-center items-center gap-8 lg:gap-16">
+                <img src="data:image/png;base64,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" alt="Bayer" class="h-12 grayscale hover:grayscale-0 transition opacity-70 hover:opacity-100">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/BASF-Logo_bw.svg/1024px-BASF-Logo_bw.svg.png" alt="BASF" class="h-12 grayscale hover:grayscale-0 transition opacity-70 hover:opacity-100">
+                <img src="https://neoagrum.com.pe/wp-content/uploads/2023/01/logo-neoagrum.png" alt="Neoagrum" class="h-14 grayscale hover:grayscale-0 transition opacity-70 hover:opacity-100" onerror="this.style.display='none'">
+                <img src="https://tqc.com.pe/wp-content/uploads/2023/01/logo-tqc.png" alt="TQC" class="h-12 grayscale hover:grayscale-0 transition opacity-70 hover:opacity-100" onerror="this.style.display='none'">
+                <img src="https://dojiw2m9tvv09.cloudfront.net/85502/brand/zo29z47d-zoetis-logo-zoetis-eit-food-partner6542.png" alt="Zoetis" class="h-10 grayscale hover:grayscale-0 transition opacity-70 hover:opacity-100">
+                <img src="https://www.vecol.com.co/wp-content/uploads/2020/06/logo-vecol.png" alt="Vecol" class="h-14 grayscale hover:grayscale-0 transition opacity-70 hover:opacity-100" onerror="this.style.display='none'">
+                <img src="https://www.msd-animal-health.com.pe/wp-content/uploads/sites/48/2020/05/msd-animal-health-logo.png" alt="MSD Salud Animal" class="h-12 grayscale hover:grayscale-0 transition opacity-70 hover:opacity-100">
+            </div>
+        </div>
+    </section>
+
+    <!-- Catálogo Dinámico -->
+    <section id="productos" class="py-24 bg-slate-50">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-6xl font-black text-agro-dark mb-4 tracking-tight">Nuestro Catálogo Completo</h2>
+                <p class="text-gray-500 font-medium mb-8">Productos seleccionados para maximizar tu producción agrícola y pecuaria</p>
+                <p class="text-gold font-bold text-lg italic">"Calidad garantizada con asesoría técnica personalizada"</p>
+                <div class="w-24 h-2 bg-gold mx-auto rounded-full mt-6"></div>
+            </div>
+
+            <!-- Filtros Dinámicos -->
+            <div class="flex flex-wrap justify-center gap-4 mb-16">
+                <button onclick="filterProducts('agri')" id="btn-agri" class="filter-btn px-10 py-4 rounded-2xl font-black text-sm shadow-lg flex items-center gap-3 bg-agro-dark text-white active">
+                    <i class="fas fa-leaf"></i> SECTOR AGRO
+                </button>
+                <button onclick="filterProducts('pecu')" id="btn-pecu" class="filter-btn px-10 py-4 rounded-2xl font-black text-sm shadow-lg flex items-center gap-3 bg-white text-agro-dark border border-gray-200">
+                    <i class="fas fa-cow"></i> SECTOR PECUARIO
+                </button>
+            </div>
+
+            <div class="mb-8 flex justify-between items-center px-2">
+                <p id="product-count" class="text-agro-dark font-bold text-sm uppercase tracking-widest bg-gold/10 px-4 py-2 rounded-full border border-gold/20">Cargando productos...</p>
+                <div class="hidden md:block text-gray-400 text-xs italic">Entrega rápida en Poltoccsa y zonas aledañas</div>
+            </div>
+
+            <div id="product-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
+                <!-- Productos inyectados por JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Contacto & Ubicación -->
+    <section id="contacto" class="py-24 bg-agro-dark text-white relative overflow-hidden">
+        <div class="absolute top-0 right-0 w-64 h-64 bg-gold opacity-10 rounded-full -mr-32 -mt-32"></div>
+        <div class="container mx-auto px-4 relative z-10">
+            <div class="grid lg:grid-cols-2 gap-16 items-center">
+                <div>
+                    <h2 class="text-5xl font-black mb-8 text-gold uppercase tracking-tighter">¡Contáctanos Hoy!</h2>
+                    <p class="text-xl text-gray-300 mb-10 leading-relaxed">"Estamos frente a la Escuela Cooprodelí en Centro Poblado Poltoccsa, Distrito San Jerónimo, Andahuaylas. ¡Ven y recibe asesoría personalizada!"</p>
+                    <p class="text-lg text-gray-200 mb-8 italic">"Precios competitivos y productos originales para tu éxito en el campo"</p>
+                    
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 mb-10">
+                        <div class="bg-white/5 p-6 rounded-3xl border border-white/10 group hover:border-gold transition">
+                            <i class="fab fa-whatsapp text-4xl text-[#25D366] mb-4 group-hover:scale-110 transition inline-block"></i>
+                            <h4 class="font-bold text-gold text-xs uppercase mb-1">WhatsApp / Ventas</h4>
+                            <p class="font-black text-2xl tracking-tight">+51 986 230 453</p>
+                        </div>
+                        <div class="bg-white/5 p-6 rounded-3xl border border-white/10 group hover:border-gold transition">
+                            <i class="fas fa-phone-alt text-4xl text-red-400 mb-4 group-hover:scale-110 transition inline-block"></i>
+                            <h4 class="font-bold text-gold text-xs uppercase mb-1">Llamadas / Asesoría</h4>
+                            <p class="font-black text-2xl tracking-tight">912 619 754</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-300">Email: neftaliyleguiapichihua@gmail.com</p>
+                </div>
+                <a href="https://www.google.com/maps/search/Centro+Poblado+Poltoccsa,+San+Jer%C3%B3nimo,+Andahuaylas,+Apur%C3%ADmac,+Peru" target="_blank" class="block rounded-[2.5rem] border-8 border-white/5 shadow-2xl overflow-hidden h-[450px] hover:border-gold/30 transition group">
+                    <div class="relative w-full h-full">
+                        <iframe src="https://www.google.com/maps?q=Centro+Poblado+Poltoccsa,+San+Jeronimo,+Andahuaylas,+Apurimac,+Peru&output=embed" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                        <div class="absolute inset-0 bg-transparent group-hover:bg-gold/5 transition pointer-events-none flex items-center justify-center">
+                            <div class="bg-gold text-white px-6 py-3 rounded-full font-bold opacity-0 group-hover:opacity-100 transition shadow-2xl">
+                                <i class="fas fa-map-marker-alt mr-2"></i>Abrir en Google Maps
+                            </div>
+                        </div>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-white py-16 text-center">
+        <div class="container mx-auto px-4">
+            <img src="logo.png" alt="Logo" class="w-28 h-28 rounded-full border-4 border-gold mx-auto mb-8 shadow-xl">
+            <h4 class="text-3xl font-black text-agro-dark tracking-tighter">AGROPECUARIA EMMANUEL</h4>
+            <p class="text-gray-500 mt-4 max-w-2xl mx-auto">"Tu éxito en el campo es nuestra prioridad. Calidad, confianza y resultados."</p>
+            <div class="flex justify-center gap-4 mt-8">
+                <span class="w-20 h-1 bg-gold rounded-full"></span>
+                <span class="text-gold font-bold text-xs uppercase tracking-[0.4em]">© 2025-2026 Todos los derechos reservados</span>
+                <span class="w-20 h-1 bg-gold rounded-full"></span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Botones Flotantes -->
+    <a href="https://wa.me/51986230453" class="fixed bottom-24 right-8 bg-[#25D366] text-white w-16 h-16 rounded-full flex items-center justify-center text-3xl shadow-2xl z-50 floating-whatsapp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+    <a href="tel:+51912619754" class="fixed bottom-8 right-8 bg-red-600 text-white w-16 h-16 rounded-full flex items-center justify-center text-3xl shadow-2xl z-50 floating-call">
+        <i class="fas fa-phone"></i>
+    </a>
+
+    <script>
+        const agricola = [
+            { name: "Herbicidas", brand: "Bayer / Syngenta / Neoagrum / BASF", img: "https://tqc.com.pe/wp-content/uploads/2024/06/BAZUKA-1.webp", desc: "Control total de malezas en cultivos de papa, maíz, quinua y hortalizas. Productos selectivos y no selectivos de última generación." },
+            { name: "Insecticidas", brand: "Syngenta / BASF / TQC", img: "https://www.duwest.pe/img/public/images/productos/1KPh6x7VbzjmVb2wr4v8GLDLFn97YEVj481shMKz.png", desc: "Protección contra plagas que afectan papa, maíz y más." },
+            { name: "Fungicidas", brand: "Bayer / Konagra / Itagro", img: "https://agrolink.ec/wp-content/uploads/2025/01/fitoraz-scaled-1.jpg", desc: "Prevención y control de hongos en cultivos andinos." },
+            { name: "Acaricidas ", brand: "Syngenta / Bayer / TQC", img: "https://pointandina.pe/wp-content/uploads/2023/10/COMBAT_1L.png", desc: "Control total de ácaros en hortalizas, frutales y cultivos andinos. Fórmulas de última generación." },
+            { name: "Nematicidas", brand: "TQC / Bayer", img: "https://www.agrobesser.com/8239-large_default/verango-prime-1l-fluopyram-500-g-l-nematicida-accion-sistemico-bayer.jpg", desc: "Control de nematodos para raíces sanas." },
+            { name: "Rodenticidas", brand: "Bayer", img: "data:image/jpeg;base64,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", desc: "Protección contra roedores en campo y almacén." },
+            { name: "Fertilizantes Químicos", brand: "Yara / Itagro", img: "data:image/jpeg;base64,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", desc: "Nutrientes esenciales para mayor rendimiento." },
+            { name: "Abonos Foliares", brand: "Neoagrum / Konagra", img: "https://tse2.mm.bing.net/th/id/OIP.7byFBrBaCE1xwtNEj_Ho6AHaKh?cb=ucfimg2&pid=ImgDet&ucfimg=1&w=187&h=265&c=7&dpr=1,3&o=7&rm=3", desc: "Absorción rápida para crecimiento vigoroso." },
+            { name: "Abonos Orgánicos", brand: "Locales / Bio", img: "https://www.elespectador.com/resizer/v2/WZOI6H7PQNFZVI4WBUTLPUY2TI.jpeg?auth=1a081fa2f03f4ee8f61d1a09d81387f1beb1844f636ad0223c02b91ea1d9dfe3&width=910&height=606&smart=true&quality=70", desc: "Mejora natural del suelo para agricultura sostenible." },
+            { name: "Semillas de Papa", brand: "Variedades Selectas", img: "https://agraria.pe/imgs/a/lx/indecopi-registra-nueva-marca-de-semilla-de-papa-20480.jpg", desc: "Yungay, Canchán, Peruanita y más." },
+            { name: "Semillas de Maíz", brand: "Híbridos", img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5e_0tPiCn3DS7_ze7mNmnA5U-_W_QPV9TWw&s", desc: "Alta producción para choclo y grano." },
+            { name: "Semillas de Quinua", brand: "Orgánica", img: "https://www.formacionengastronomia.com/wp-content/uploads/2017/08/QuinoaAulaLatina-1024x683.jpg", desc: "Blanca, roja y negra de calidad premium." }
+        ];
+
+        const pecuario = [
+            { name: "Antiparasitarios", brand: "MSD / Zoetis / Vecol", img: "https://biomont.com.pe/wp-content/uploads/2024/10/biomec120ladorado500ml.webp", desc: "Desparasitación completa para vacunos y ovinos." },
+            { name: "Antibióticos Amplio Espectro", brand: "Zoetis / MSD", img: "https://www.agrovetmanantial.com/assets/images/productos-veterinaria/biomizona.webp", desc: "Tratamiento efectivo contra infecciones." },
+            { name: "Suplementos Minerales", brand: "Konagra / Locales", img: "https://biomont.com.pe/wp-content/uploads/2024/10/racion4kg.webp", desc: "Suplemento mineral en bloques para ganado sano." },
+            { name: "Vitaminas", brand: "Vecol / Bayer", img: "https://www.agrovetmanantial.com/assets/images/productos-veterinaria/vigantol-ade.webp", desc: "Inyectables ADE para refuerzo inmunológico." },
+            { name: "Vacunas Biológicas", brand: "Oficial / MSD", img: "https://www.agrovetmanantial.com/assets/images/productos-veterinaria/bovilis.webp", desc: "Contra aftosa, carbunco y clostridiales." },
+            { name: "Sueros Rehidratantes", brand: "Vecol / Zoetis", img: "https://animalbest.com.ec/img/p/3/6/36-large_default.jpg", desc: "Recuperación rápida en casos de deshidratación." }
+        ];
+
+        function renderProducts(list) {
+            const grid = document.getElementById('product-grid');
+            const counter = document.getElementById('product-count');
+            grid.innerHTML = '';
+            counter.innerText = `${list.length} PRODUCTOS DISPONIBLES`;
+            
+            list.forEach((p, index) => {
+                const card = document.createElement('div');
+                card.className = "product-card bg-white rounded-[2.5rem] overflow-hidden shadow-lg flex flex-col h-full border border-gray-100 group";
+                card.style.animationDelay = `${index * 0.08}s`;
+                
+                card.innerHTML = `
+                    <div class="h-56 relative overflow-hidden">
+                        <img src="${p.img}" alt="${p.name}" class="w-full h-full object-cover transition duration-700 group-hover:scale-110" loading="lazy" referrerpolicy="no-referrer" onerror="this.onerr">
+                        <div class="absolute top-4 left-4 bg-agro-dark/90 backdrop-blur-md text-white px-4 py-2 rounded-full text-xs font-black uppercase tracking-widest shadow-xl">
+                            ${p.brand}
+                        </div>
+                    </div>
+                    <div class="p-8 flex flex-col flex-grow text-center">
+                        <h3 class="text-2xl font-black text-agro-dark mb-4 leading-tight uppercase tracking-tight">${p.name}</h3>
+                        <p class="text-gray-600 text-base mb-8 leading-relaxed flex-grow">${p.desc}</p>
+                        <div class="mt-auto">
+                            <a href="https://wa.me/51986230453?text=Hola,%20quiero%20cotización%20de%20${encodeURIComponent(p.name)}%20(${encodeURIComponent(p.brand)})" 
+                               class="bg-agro-dark text-white px-8 py-4 rounded-2xl font-black text-sm hover:bg-gold transition-all duration-300 w-full block shadow-lg uppercase tracking-wider">
+                                Cotizar por WhatsApp <i class="fab fa-whatsapp ml-2"></i>
+                            </a>
+                        </div>
+                    </div>
+                `;
+                grid.appendChild(card);
+            });
+        }
+
+        function filterProducts(type) {
+            const btnAgri = document.getElementById('btn-agri');
+            const btnPecu = document.getElementById('btn-pecu');
+            
+            if(type === 'agri') {
+                btnAgri.classList.add('bg-agro-dark', 'text-white', 'active');
+                btnAgri.classList.remove('bg-white', 'text-agro-dark');
+                btnPecu.classList.remove('bg-agro-dark', 'text-white', 'active');
+                btnPecu.classList.add('bg-white', 'text-agro-dark');
+                renderProducts(agricola);
+            } else {
+                btnPecu.classList.add('bg-agro-dark', 'text-white', 'active');
+                btnPecu.classList.remove('bg-white', 'text-agro-dark');
+                btnAgri.classList.remove('bg-agro-dark', 'text-white', 'active');
+                btnAgri.classList.add('bg-white', 'text-agro-dark');
+                renderProducts(pecuario);
+            }
+        }
+
+        window.onload = () => filterProducts('agri');
+    </script>
+</body>
+</html>
